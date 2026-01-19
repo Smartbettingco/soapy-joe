@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop - Soapy Joe & Brothers</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>Soapy Joe & Brothers</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="cart.html" id="cart-link">Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Our Soaps</h2>
+    <div class="products">
+      <!-- Single Bar -->
+      <div class="product">
+        <h3>Single Bar - $5</h3>
+        <select id="single-scent">
+          <option value="">Choose scent</option>
+          <option value="Lavender Honey">Lavender Honey</option>
+          <option value="Patchouli">Patchouli</option>
+          <option value="Eucalyptus / Mint">Eucalyptus / Mint</option>
+          <option value="Mango Citrus">Mango Citrus</option>
+        </select>
+        <button onclick="addToCart('single', document.getElementById('single-scent').value)">Add to Cart</button>
+      </div>
+
+      <!-- 3-Pack -->
+      <div class="product">
+        <h3>3-Pack - $15</h3>
+        <select id="triple-scent">
+          <option value="">Choose scent or Variety</option>
+          <option value="Lavender Honey">All Lavender Honey</option>
+          <option value="Patchouli">All Patchouli</option>
+          <option value="Eucalyptus / Mint">All Eucalyptus / Mint</option>
+          <option value="Mango Citrus">All Mango Citrus</option>
+          <option value="Variety (surprise mix)">Variety (surprise mix)</option>
+        </select>
+        <button onclick="addToCart('triple', document.getElementById('triple-scent').value)">Add to Cart</button>
+      </div>
+    </div>
+
+    <a href="cart.html" class="btn">View Cart</a>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Soapy Joe & Brothers</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart - Soapy Joe & Brothers</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>Soapy Joe & Brothers</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Your Cart</h2>
+    <div id="cart-items"></div>
+    <p id="cart-total">Total: $0</p>
+
+    <h3>Checkout</h3>
+    <div id="form-container">
+      <!-- Your iframe will go here -->
+      <iframe id="checkout-form" src="https://docs.google.com/forms/d/e/1FAIpQLSdpI3gedJ8_ks7BeMehPWRsLD9P4cZYSGJF4hc5HvrwlW53pg/viewform?embedded=true" width="100%" height="1200" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Soapy Joe & Brothers</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // Pre-fill form when cart is loaded
+    window.addEventListener('load', function() {
+      prefillForm();
+    });
+  </script>
+</body>
+</html>
